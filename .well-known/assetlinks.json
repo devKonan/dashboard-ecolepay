@@ -1,0 +1,11 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.lkmdigital.entraideseducation",
+      "sha256_cert_fingerprints":
+        ["58:54:D6:8C:83:E8:52:CE:B3:69:89:C6:E2:C7:84:DC:D6:5B:CA:D4:1A:1A:E8:99:7E:7E:B7:46:09:35:1E:CB"]
+    }
+  }
+]

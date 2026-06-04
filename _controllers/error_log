@@ -1,0 +1,61 @@
+[02-Oct-2022 16:17:42 Africa/Abidjan] PHP Notice:  Undefined index: description in /home/madalwnc/public_html/admin/_controllers/controllernews.php on line 25
+[02-Oct-2022 16:17:42 Africa/Abidjan] PHP Notice:  Undefined index: date in /home/madalwnc/public_html/admin/_controllers/controllernews.php on line 26
+[02-Oct-2022 16:28:33 Africa/Abidjan] PHP Notice:  Undefined index: date in /home/madalwnc/public_html/admin/_controllers/controllernews.php on line 26
+[02-Oct-2022 16:32:07 Africa/Abidjan] PHP Notice:  Undefined index: date in /home/madalwnc/public_html/admin/_controllers/controllernews.php on line 26
+[02-Oct-2022 16:32:53 Africa/Abidjan] PHP Notice:  Undefined index: date in /home/madalwnc/public_html/admin/_controllers/controllernews.php on line 26
+[02-Oct-2022 16:36:15 Africa/Abidjan] PHP Notice:  Undefined index: date in /home/madalwnc/public_html/admin/_controllers/controllernews.php on line 26
+[02-Oct-2022 19:01:56 Africa/Abidjan] PHP Notice:  Undefined index: id in /home/madalwnc/public_html/admin/_controllers/controllernews.php on line 55
+[02-Oct-2022 19:01:56 Africa/Abidjan] PHP Warning:  Creating default object from empty value in /home/madalwnc/public_html/admin/_controllers/controllernews.php on line 57
+[02-Oct-2022 19:01:56 Africa/Abidjan] PHP Warning:  getimagesize(): Filename cannot be empty in /home/madalwnc/public_html/admin/_functions/functions.php on line 576
+[02-Oct-2022 19:01:56 Africa/Abidjan] PHP Notice:  Undefined property: stdClass::$image in /home/madalwnc/public_html/admin/_controllers/controllernews.php on line 63
+[02-Oct-2022 19:01:56 Africa/Abidjan] PHP Fatal error:  Uncaught Error: Call to undefined method stdClass::update() in /home/madalwnc/public_html/admin/_controllers/controllernews.php:67
+Stack trace:
+#0 /home/madalwnc/public_html/admin/_controllers/controllernews.php(101): update_news()
+#1 {main}
+  thrown in /home/madalwnc/public_html/admin/_controllers/controllernews.php on line 67
+[02-Oct-2022 19:07:06 Africa/Abidjan] PHP Notice:  Undefined index: id in /home/madalwnc/public_html/admin/_controllers/controllernews.php on line 55
+[02-Oct-2022 19:07:06 Africa/Abidjan] PHP Warning:  Creating default object from empty value in /home/madalwnc/public_html/admin/_controllers/controllernews.php on line 57
+[02-Oct-2022 19:07:06 Africa/Abidjan] PHP Warning:  getimagesize(): Filename cannot be empty in /home/madalwnc/public_html/admin/_functions/functions.php on line 576
+[02-Oct-2022 19:07:06 Africa/Abidjan] PHP Notice:  Undefined property: stdClass::$image in /home/madalwnc/public_html/admin/_controllers/controllernews.php on line 63
+[02-Oct-2022 19:07:06 Africa/Abidjan] PHP Fatal error:  Uncaught Error: Call to undefined method stdClass::ModifierNews() in /home/madalwnc/public_html/admin/_controllers/controllernews.php:67
+Stack trace:
+#0 /home/madalwnc/public_html/admin/_controllers/controllernews.php(101): update_news()
+#1 {main}
+  thrown in /home/madalwnc/public_html/admin/_controllers/controllernews.php on line 67
+[02-Oct-2022 19:08:58 Africa/Abidjan] PHP Notice:  Undefined index: id in /home/madalwnc/public_html/admin/_controllers/controllernews.php on line 57
+[02-Oct-2022 19:08:58 Africa/Abidjan] PHP Warning:  Creating default object from empty value in /home/madalwnc/public_html/admin/_controllers/controllernews.php on line 59
+[02-Oct-2022 19:08:58 Africa/Abidjan] PHP Warning:  getimagesize(): Filename cannot be empty in /home/madalwnc/public_html/admin/_functions/functions.php on line 576
+[02-Oct-2022 19:08:58 Africa/Abidjan] PHP Notice:  Undefined property: stdClass::$image in /home/madalwnc/public_html/admin/_controllers/controllernews.php on line 65
+[02-Oct-2022 19:08:58 Africa/Abidjan] PHP Fatal error:  Uncaught Error: Call to undefined method stdClass::ModifierNews() in /home/madalwnc/public_html/admin/_controllers/controllernews.php:69
+Stack trace:
+#0 /home/madalwnc/public_html/admin/_controllers/controllernews.php(103): update_news()
+#1 {main}
+  thrown in /home/madalwnc/public_html/admin/_controllers/controllernews.php on line 69
+[02-Oct-2022 19:11:03 Africa/Abidjan] PHP Warning:  getimagesize(): Filename cannot be empty in /home/madalwnc/public_html/admin/_functions/functions.php on line 576
+[02-Oct-2022 19:14:42 Africa/Abidjan] PHP Warning:  getimagesize(): Filename cannot be empty in /home/madalwnc/public_html/admin/_functions/functions.php on line 576
+[02-Oct-2022 19:21:25 Africa/Abidjan] PHP Warning:  getimagesize(): Filename cannot be empty in /home/madalwnc/public_html/admin/_functions/functions.php on line 576
+[02-Oct-2022 19:23:02 Africa/Abidjan] PHP Warning:  getimagesize(): Filename cannot be empty in /home/madalwnc/public_html/admin/_functions/functions.php on line 576
+[02-Oct-2022 19:23:43 Africa/Abidjan] PHP Warning:  getimagesize(): Filename cannot be empty in /home/madalwnc/public_html/admin/_functions/functions.php on line 576
+[05-Oct-2022 23:09:06 Africa/Abidjan] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'image' in 'field list' in /home/madalwnc/public_html/admin/_class/spacework.php:77
+Stack trace:
+#0 /home/madalwnc/public_html/admin/_class/spacework.php(77): PDOStatement->execute()
+#1 /home/madalwnc/public_html/admin/_controllers/controllerfocus.php(35): spacework->add()
+#2 /home/madalwnc/public_html/admin/_controllers/controllerfocus.php(101): add_focus()
+#3 {main}
+  thrown in /home/madalwnc/public_html/admin/_class/spacework.php on line 77
+[05-Oct-2022 23:12:16 Africa/Abidjan] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'image' in 'field list' in /home/madalwnc/public_html/admin/_class/spacework.php:77
+Stack trace:
+#0 /home/madalwnc/public_html/admin/_class/spacework.php(77): PDOStatement->execute()
+#1 /home/madalwnc/public_html/admin/_controllers/controllerfocus.php(35): spacework->add()
+#2 /home/madalwnc/public_html/admin/_controllers/controllerfocus.php(101): add_focus()
+#3 {main}
+  thrown in /home/madalwnc/public_html/admin/_class/spacework.php on line 77
+[05-Oct-2022 23:14:53 Africa/Abidjan] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'image' in 'field list' in /home/madalwnc/public_html/admin/_class/spacework.php:77
+Stack trace:
+#0 /home/madalwnc/public_html/admin/_class/spacework.php(77): PDOStatement->execute()
+#1 /home/madalwnc/public_html/admin/_controllers/controllerfocus.php(35): spacework->add()
+#2 /home/madalwnc/public_html/admin/_controllers/controllerfocus.php(101): add_focus()
+#3 {main}
+  thrown in /home/madalwnc/public_html/admin/_class/spacework.php on line 77
+[05-Oct-2022 23:26:48 Africa/Abidjan] PHP Notice:  Undefined index: date in /home/madalwnc/public_html/admin/_controllers/controllerfocus.php on line 60
+[05-Oct-2022 23:29:07 Africa/Abidjan] PHP Notice:  Undefined index: date in /home/madalwnc/public_html/admin/_controllers/controllerfocus.php on line 60

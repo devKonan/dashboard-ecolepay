@@ -1,0 +1,52 @@
+[30-Sep-2022 15:20:25 UTC] PHP Notice:  Undefined index: folder in /home/madalwnc/public_html/admin/_GeneratorV4.0.1/table-gertion.php on line 12
+[30-Sep-2022 15:20:25 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on string in /home/madalwnc/public_html/admin/_GeneratorV4.0.1/traitement.php:52
+Stack trace:
+#0 /home/madalwnc/public_html/admin/_GeneratorV4.0.1/table-gertion.php(19): get_list_table('madalwnc_madame...', 'Connection fail...')
+#1 /home/madalwnc/public_html/admin/_GeneratorV4.0.1/index.php(50): include('/home/madalwnc/...')
+#2 {main}
+  thrown in /home/madalwnc/public_html/admin/_GeneratorV4.0.1/traitement.php on line 52
+[30-Sep-2022 15:20:50 UTC] PHP Notice:  Undefined index: folder in /home/madalwnc/public_html/admin/_GeneratorV4.0.1/table-gertion.php on line 12
+[30-Sep-2022 15:20:50 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on string in /home/madalwnc/public_html/admin/_GeneratorV4.0.1/traitement.php:52
+Stack trace:
+#0 /home/madalwnc/public_html/admin/_GeneratorV4.0.1/table-gertion.php(19): get_list_table('madalwnc_madame...', 'Connection fail...')
+#1 /home/madalwnc/public_html/admin/_GeneratorV4.0.1/index.php(50): include('/home/madalwnc/...')
+#2 {main}
+  thrown in /home/madalwnc/public_html/admin/_GeneratorV4.0.1/traitement.php on line 52
+[30-Sep-2022 15:21:29 UTC] PHP Notice:  Undefined index: host-name in /home/madalwnc/public_html/admin/_GeneratorV4.0.1/traitement.php on line 3
+[30-Sep-2022 15:21:29 UTC] PHP Notice:  Undefined index: db-name in /home/madalwnc/public_html/admin/_GeneratorV4.0.1/traitement.php on line 3
+[30-Sep-2022 15:21:29 UTC] PHP Notice:  Undefined index: user-name in /home/madalwnc/public_html/admin/_GeneratorV4.0.1/traitement.php on line 3
+[30-Sep-2022 15:21:29 UTC] PHP Notice:  Undefined index: password in /home/madalwnc/public_html/admin/_GeneratorV4.0.1/traitement.php on line 3
+[30-Sep-2022 15:21:29 UTC] PHP Notice:  Undefined index: host-name in /home/madalwnc/public_html/admin/_GeneratorV4.0.1/table-gertion.php on line 8
+[30-Sep-2022 15:21:29 UTC] PHP Notice:  Undefined index: db-name in /home/madalwnc/public_html/admin/_GeneratorV4.0.1/table-gertion.php on line 9
+[30-Sep-2022 15:21:29 UTC] PHP Notice:  Undefined index: user-name in /home/madalwnc/public_html/admin/_GeneratorV4.0.1/table-gertion.php on line 10
+[30-Sep-2022 15:21:29 UTC] PHP Notice:  Undefined index: password in /home/madalwnc/public_html/admin/_GeneratorV4.0.1/table-gertion.php on line 11
+[30-Sep-2022 15:21:29 UTC] PHP Notice:  Undefined index: folder in /home/madalwnc/public_html/admin/_GeneratorV4.0.1/table-gertion.php on line 12
+[30-Sep-2022 15:21:29 UTC] PHP Notice:  Undefined index: db-name in /home/madalwnc/public_html/admin/_GeneratorV4.0.1/table-gertion.php on line 19
+[30-Sep-2022 15:21:29 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on string in /home/madalwnc/public_html/admin/_GeneratorV4.0.1/traitement.php:52
+Stack trace:
+#0 /home/madalwnc/public_html/admin/_GeneratorV4.0.1/table-gertion.php(19): get_list_table(NULL, 'Connection fail...')
+#1 /home/madalwnc/public_html/admin/_GeneratorV4.0.1/index.php(50): include('/home/madalwnc/...')
+#2 {main}
+  thrown in /home/madalwnc/public_html/admin/_GeneratorV4.0.1/traitement.php on line 52
+[30-Sep-2022 15:21:36 UTC] PHP Notice:  Undefined index: folder in /home/madalwnc/public_html/admin/_GeneratorV4.0.1/table-gertion.php on line 12
+[30-Sep-2022 15:21:36 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on string in /home/madalwnc/public_html/admin/_GeneratorV4.0.1/traitement.php:52
+Stack trace:
+#0 /home/madalwnc/public_html/admin/_GeneratorV4.0.1/table-gertion.php(19): get_list_table('madalwnc_madame...', 'Connection fail...')
+#1 /home/madalwnc/public_html/admin/_GeneratorV4.0.1/index.php(50): include('/home/madalwnc/...')
+#2 {main}
+  thrown in /home/madalwnc/public_html/admin/_GeneratorV4.0.1/traitement.php on line 52
+[30-Sep-2022 15:22:10 UTC] PHP Notice:  Undefined index: folder in /home/madalwnc/public_html/admin/_GeneratorV4.0.1/table-gertion.php on line 12
+[30-Sep-2022 15:22:10 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on string in /home/madalwnc/public_html/admin/_GeneratorV4.0.1/traitement.php:52
+Stack trace:
+#0 /home/madalwnc/public_html/admin/_GeneratorV4.0.1/table-gertion.php(19): get_list_table('madalwnc_madame...', 'Connection fail...')
+#1 /home/madalwnc/public_html/admin/_GeneratorV4.0.1/index.php(50): include('/home/madalwnc/...')
+#2 {main}
+  thrown in /home/madalwnc/public_html/admin/_GeneratorV4.0.1/traitement.php on line 52
+[30-Sep-2022 15:22:24 UTC] PHP Notice:  Undefined index: folder in /home/madalwnc/public_html/admin/_GeneratorV4.0.1/table-gertion.php on line 12
+[30-Sep-2022 15:22:24 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on string in /home/madalwnc/public_html/admin/_GeneratorV4.0.1/traitement.php:52
+Stack trace:
+#0 /home/madalwnc/public_html/admin/_GeneratorV4.0.1/table-gertion.php(19): get_list_table('madalwnc_madame...', 'Connection fail...')
+#1 /home/madalwnc/public_html/admin/_GeneratorV4.0.1/index.php(50): include('/home/madalwnc/...')
+#2 {main}
+  thrown in /home/madalwnc/public_html/admin/_GeneratorV4.0.1/traitement.php on line 52
+[30-Sep-2022 15:22:30 UTC] PHP Notice:  Undefined index: folder in /home/madalwnc/public_html/admin/_GeneratorV4.0.1/table-gertion.php on line 12

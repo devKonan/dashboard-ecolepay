@@ -1,0 +1,35 @@
+RewriteEngine On 
+RewriteCond %{HTTP_HOST} ^(www\.)(.+) [OR]
+RewriteCond %{HTTPS} off
+#RewriteCond %{HTTP_HOST} ^(www\.)?(.+)
+#RewriteRule ^ https://%2%{REQUEST_URI} [R=301,L]
+
+
+#details
+
+RewriteRule ^restore-([a-zA-Z/0-9]+)$ index.php?page=restore&hash=$1
+
+RewriteRule ^([a-zA-Z/-]+)-([0-9]+)$ index.php?page=$1&id=$2
+
+
+#controller
+RewriteRule ^download_template_tb_lkmdigital$ _controllers/controllertb_lkmdigital.php?function=download_template_tb_lkmdigital [L,QSA]
+RewriteRule ^bulk_import_tb_lkmdigital$ _controllers/controllertb_lkmdigital.php?function=bulk_import_tb_lkmdigital [L,QSA]
+RewriteRule ^promouvoir_tb_lkmdigital$ _controllers/controllertb_lkmdigital.php?function=promouvoir_tb_lkmdigital [L,QSA]
+RewriteRule ^promotion_globale_tb_lkmdigital$ _controllers/controllertb_lkmdigital.php?function=promotion_globale_tb_lkmdigital [L,QSA]
+RewriteRule ^save_eleve_tarifs$ _controllers/controllereleve_tarifs.php?function=save_eleve_tarifs [L,QSA]
+RewriteRule ^save_tarifs_tranches$ _controllers/controllertb_tarifs_tranches.php?function=save_tarifs_tranches [L,QSA]
+RewriteRule ^get_tarifs_tranches$ _controllers/controllertb_tarifs_tranches.php?function=get_tarifs_tranches [L,QSA]
+RewriteRule ^appliquer_tranches_tous$ _controllers/controllertb_tarifs_tranches.php?function=appliquer_tranches_tous [L,QSA]
+RewriteRule ^get_eleve_tarifs$ _controllers/controllereleve_tarifs.php?function=get_eleve_tarifs [L,QSA]
+RewriteRule ^payer_tranche$ _controllers/controllereleve_tarifs.php?function=payer_tranche [L,QSA]
+RewriteRule ^delete_eleve_tranche$ _controllers/controllereleve_tarifs.php?function=delete_eleve_tranche [L,QSA]
+RewriteRule ^([a-z]+)_([a-zA-Z0-9/_]+)_([0-9]+)$ _controllers/controller$2.php?function=$1_$2&id=$3
+RewriteRule ^([a-z]+)_([a-zA-Z0-9/_]+)$ _controllers/controller$2.php?function=$1_$2
+RewriteRule ^([a-z]+)_([a-zA-Z0-9/_]+)_([0-9]+)_([0-9]+)$ _controllers/controller$2.php?function=$1_$2&id=$3&status=$4
+
+#pages
+RewriteRule ^([a-zA-Z0-9/-]+)$ index.php?page=$1
+
+#php_value display_errors on
+#add more
