@@ -337,7 +337,7 @@ $total_paye_grp = [
 .section-badge-year { font-size:11px; font-weight:500; color:#fff; background:#0866C6; border-radius:20px; padding:2px 10px; }
 
 /* Tabs affectation */
-.aff-tabs { display:inline-flex; background:#f0f2f5; border-radius:8px; padding:3px; gap:2px; margin-bottom:18px; }
+.aff-tabs { display:inline-flex; background:#f0f2f5; border-radius:8px; padding:3px; gap:2px; margin-bottom:0; margin-left:auto; }
 .aff-tab {
     padding:6px 18px; border-radius:6px; border:none; background:transparent;
     font-size:13px; font-weight:500; color:#6c757d; cursor:pointer; transition:all .2s;
@@ -422,6 +422,14 @@ $total_paye_grp = [
             <input type="date" name="date2" class="rf-input" value="<?= htmlspecialchars($date2) ?>">
             <button type="submit" class="btn-rf">Filtrer</button>
             <button type="button" class="btn-rf btn-rf-reset" onclick="window.location='rapport-financier'"><i class="fa fa-refresh"></i></button>
+            <div class="aff-tabs" id="aff-tabs">
+                <button type="button" class="aff-tab affecte active" data-group="affecte">
+                    <i class="fa fa-check-circle" style="margin-right:5px;"></i> Affectés
+                </button>
+                <button type="button" class="aff-tab non_affecte" data-group="non_affecte">
+                    <i class="fa fa-minus-circle" style="margin-right:5px;"></i> Non affectés
+                </button>
+            </div>
         </form>
     </div>
 
@@ -466,18 +474,6 @@ $total_paye_grp = [
             <span class="section-badge-year"><?= htmlspecialchars($annee_tarifs) ?></span>
         </div>
 
-        <div class="aff-tabs" id="aff-tabs">
-            <button class="aff-tab active" data-group="total">
-                <i class="fa fa-globe" style="margin-right:5px;"></i> Total
-            </button>
-            <button class="aff-tab affecte" data-group="affecte">
-                <i class="fa fa-check-circle" style="margin-right:5px;"></i> Affectés
-            </button>
-            <button class="aff-tab non_affecte" data-group="non_affecte">
-                <i class="fa fa-minus-circle" style="margin-right:5px;"></i> Non affectés
-            </button>
-        </div>
-
         <div class="donuts-grid">
         <?php foreach ($categories as $key => $cat): ?>
         <div class="donut-card">
@@ -491,7 +487,7 @@ $total_paye_grp = [
                 <canvas id="donut_<?= $key ?>"></canvas>
                 <div class="donut-center">
                     <div class="donut-center-val" id="dcval_<?= $key ?>">—</div>
-                    <div class="donut-center-lbl" id="dclbl_<?= $key ?>">Prévu</div>
+                    <div class="donut-center-lbl" id="dclbl_<?= $key ?>">Montant escompté</div>
                 </div>
             </div>
             <div class="donut-stats" id="dstats_<?= $key ?>">
@@ -509,9 +505,9 @@ $total_paye_grp = [
                 <thead style="background:#f8f9fa;">
                     <tr>
                         <th style="min-width:130px;">Catégorie</th>
-                        <th>Prévu</th>
-                        <th>Payé</th>
-                        <th>Reste</th>
+                        <th>Montant escompté</th>
+                        <th>Montant encaissé</th>
+                        <th>Reste à encaisser</th>
                         <th style="width:140px;">Avancement</th>
                         <th>%</th>
                     </tr>
@@ -674,7 +670,7 @@ $total_paye_grp = [
     var moisData    = <?= $chart_mensuel_data ?>;
 
     var donutCharts = {};
-    var activeGroup = 'total';
+    var activeGroup = 'affecte';
 
     // ---- Helper : format court ----
     function fmtShort(v) {
@@ -694,15 +690,15 @@ $total_paye_grp = [
         var resteClass = reste > 0 ? 'red' : 'green';
         return '<div class="dsr">'
             + '<span class="dsr-dot" style="background:#b8c0cc; border:1.5px solid #dee2e6;"></span>'
-            + '<span class="dsr-name">Prévu</span>'
+            + '<span class="dsr-name">Montant escompté</span>'
             + '<span class="dsr-val">' + fmtFull(prevu) + '</span></div>'
             + '<div class="dsr">'
             + '<span class="dsr-dot" style="background:' + d.color + ';"></span>'
-            + '<span class="dsr-name">Payé</span>'
+            + '<span class="dsr-name">Montant encaissé</span>'
             + '<span class="dsr-val" style="color:' + d.color + ';">' + fmtFull(paye) + '</span></div>'
             + '<div class="dsr">'
             + '<span class="dsr-dot" style="background:' + (reste > 0 ? '#dc3545' : '#28a745') + ';"></span>'
-            + '<span class="dsr-name">Reste</span>'
+            + '<span class="dsr-name">Reste à encaisser</span>'
             + '<span class="dsr-val ' + resteClass + '">' + fmtFull(reste) + '</span></div>';
     }
 
@@ -724,7 +720,7 @@ $total_paye_grp = [
         var cval = document.getElementById('dcval_' + key);
         var clbl = document.getElementById('dclbl_' + key);
         if (cval) cval.textContent = hasAny ? fmtShort(prevu > 0 ? prevu : paye) : '—';
-        if (clbl) clbl.textContent = prevu > 0 ? 'Prévu' : (paye > 0 ? 'Payé' : '');
+        if (clbl) clbl.textContent = prevu > 0 ? 'Montant escompté' : (paye > 0 ? 'Montant encaissé' : '');
 
         // Stats
         var stats = document.getElementById('dstats_' + key);
@@ -744,7 +740,7 @@ $total_paye_grp = [
             donutCharts[key] = new Chart(canvas.getContext('2d'), {
                 type: 'doughnut',
                 data: {
-                    labels: ['Payé', 'Reste à payer'],
+                    labels: ['Montant encaissé', 'Reste à encaisser'],
                     datasets: [{
                         data: chartData,
                         backgroundColor: chartColors,
@@ -793,8 +789,8 @@ $total_paye_grp = [
         });
     });
 
-    // Init avec le groupe "total"
-    renderGroup('total');
+    // Init avec le groupe "affecte"
+    renderGroup('affecte');
 
     // ---- Donut global répartition ----
     var filteredLabels = [], filteredData = [], filteredColors = [];
